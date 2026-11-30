@@ -1,0 +1,197 @@
+{
+  "step4_runtime_s": 4364.0,
+  "solver": "3D D3Q19 Hermite-Regularized LBM (Latt & Chopard 2006) + Bouzidi curved walls + 0D-HABR-parameterized pulsatile RC outlet boundary coupling",
+  "symmetric_y_check": {
+    "Q_in_mL_min": 42.649,
+    "Q_L_mL_min": 21.332,
+    "Q_R_mL_min": 21.332,
+    "mass_err_pct": 0.0344,
+    "branch_asym_pct": 0.0,
+    "PASS": true
+  },
+  "grid_convergence": {
+    "Q_L_mL_min": {
+      "coarse_10": 62.227,
+      "med_15": 67.053,
+      "fine_22": 67.253,
+      "rel_med_to_fine_pct": 0.297,
+      "GCI_fine_pct": 0.166
+    },
+    "dP_L_stat_mmHg": {
+      "coarse_10": 1.7088,
+      "med_15": 1.6822,
+      "fine_22": 1.7081,
+      "rel_med_to_fine_pct": 1.516
+    },
+    "WSS_throat_Pa": {
+      "coarse_10": 5.8507,
+      "med_15": 5.7433,
+      "fine_22": 5.8665,
+      "rel_med_to_fine_pct": 2.1
+    },
+    "WSS_post_LHA_Pa": {
+      "coarse_10": 2.0941,
+      "med_15": 2.0567,
+      "fine_22": 2.1145,
+      "rel_med_to_fine_pct": 2.734
+    },
+    "WSS_hom_RHA_Pa": {
+      "coarse_10": 1.0626,
+      "med_15": 1.0908,
+      "fine_22": 1.0578,
+      "rel_med_to_fine_pct": 3.12
+    }
+  },
+  "passive_loss_curves": {
+    "0.0": {
+      "k_lin_L": 0.8772,
+      "k_quad_L": 0.2112,
+      "k_lin_R": 0.5511,
+      "k_quad_R": 0.0
+    },
+    "0.25": {
+      "k_lin_L": 0.9241,
+      "k_quad_L": 0.3303,
+      "k_lin_R": 0.5421,
+      "k_quad_R": 0.0
+    },
+    "0.5": {
+      "k_lin_L": 1.2151,
+      "k_quad_L": 0.5685,
+      "k_lin_R": 0.5204,
+      "k_quad_R": 0.0
+    },
+    "0.75": {
+      "k_lin_L": 3.1369,
+      "k_quad_L": 2.5295,
+      "k_lin_R": 0.5931,
+      "k_quad_R": 0.0104
+    }
+  },
+  "geometric_viscosity_sensitivities": [
+    {
+      "sensitivity": "Primary elliptical l=4D, mu=3.5",
+      "Q_L_mL_min": 66.677,
+      "dP_L_stat_mmHg": 1.6731,
+      "WSS_throat_Pa": 5.5964,
+      "WSS_post_LHA_Pa": 2.0807
+    },
+    {
+      "sensitivity": "Short throat l=2D, mu=3.5",
+      "Q_L_mL_min": 71.677,
+      "dP_L_stat_mmHg": 1.3415,
+      "WSS_throat_Pa": 6.7545,
+      "WSS_post_LHA_Pa": 2.1658
+    },
+    {
+      "sensitivity": "Long throat l=6D, mu=3.5",
+      "Q_L_mL_min": 62.144,
+      "dP_L_stat_mmHg": 2.0984,
+      "WSS_throat_Pa": 5.1319,
+      "WSS_post_LHA_Pa": 2.018
+    },
+    {
+      "sensitivity": "Circular area-matched S=0.50",
+      "Q_L_mL_min": 68.464,
+      "dP_L_stat_mmHg": 1.6293,
+      "WSS_throat_Pa": 5.5799,
+      "WSS_post_LHA_Pa": 2.2287
+    },
+    {
+      "sensitivity": "Low viscosity mu=3.0 mPa*s",
+      "Q_L_mL_min": 69.501,
+      "dP_L_stat_mmHg": 1.7294,
+      "WSS_throat_Pa": 5.7644,
+      "WSS_post_LHA_Pa": 1.9046
+    },
+    {
+      "sensitivity": "High viscosity mu=4.0 mPa*s",
+      "Q_L_mL_min": 61.548,
+      "dP_L_stat_mmHg": 1.6559,
+      "WSS_throat_Pa": 5.6558,
+      "WSS_post_LHA_Pa": 2.2696
+    }
+  ],
+  "regional_controls": [
+    {
+      "control": "Systemic-only (-20%)",
+      "MAP_mmHg": 61.72,
+      "Q_L_mL_min": 110.23,
+      "Q_R_mL_min": 212.09,
+      "dQ_L_pct": -15.47,
+      "dQ_R_pct": -15.98
+    },
+    {
+      "control": "Splanchnic-only (-20%)",
+      "MAP_mmHg": 71.47,
+      "Q_L_mL_min": 125.27,
+      "Q_R_mL_min": 241.85,
+      "dQ_L_pct": -3.93,
+      "dQ_R_pct": -4.19
+    },
+    {
+      "control": "Hepatic-only equal (-20%)",
+      "MAP_mmHg": 72.08,
+      "Q_L_mL_min": 154.67,
+      "Q_R_mL_min": 306.29,
+      "dQ_L_pct": 18.62,
+      "dQ_R_pct": 21.34
+    },
+    {
+      "control": "Hepatic-only RHA (-20%, r=0)",
+      "MAP_mmHg": 72.38,
+      "Q_L_mL_min": 128.25,
+      "Q_R_mL_min": 308.72,
+      "dQ_L_pct": -1.64,
+      "dQ_R_pct": 22.31
+    },
+    {
+      "control": "Reversal control (LHA -20% only)",
+      "MAP_mmHg": 72.74,
+      "Q_L_mL_min": 157.2,
+      "Q_R_mL_min": 250.41,
+      "dQ_L_pct": 20.56,
+      "dQ_R_pct": -0.8
+    }
+  ],
+  "max_heldout_surrogate_QL_err_pct": 8.22,
+  "max_heldout_surrogate_QR_err_pct": 9.45,
+  "max_3d_mass_err_pct": 0.2447,
+  "max_port_err_pct": 0.267,
+  "patch_runtime_s": 762.0,
+  "n_direct_3d_cases_converged": 8,
+  "step5_sol_remediation_runtime_s": 9346.0,
+  "n_direct_3d_cases_run": 8,
+  "n_direct_3d_cases_periodic_converged": 8,
+  "periodic_convergence_criteria": "Successive-beat (Beat k vs k-1, k>=2): max|dQ_L|/mean <1%, max|dQ_R|/mean <1%, |d(dP)|/dP <1%, |d(TAWSS)|/TAWSS <1%, |d(OSI_post)| <0.0005",
+  "max_beat_diff_QL_pct": 0.2887,
+  "max_beat_diff_QR_pct": 0.2729,
+  "max_beat_diff_dP_pct": 0.055,
+  "max_beat_diff_TAWSS_pct": 0.04,
+  "max_beat_diff_OSI_abs": 3.3e-05,
+  "max_mach_peak": 0.2454,
+  "max_drho_peak_pct": 3.0515,
+  "max_3d_mass_err_max_phase_pct": 0.3477,
+  "pulsatile_low_mach_dt_sensitivity": {
+    "primary_nu_lu": 0.0016,
+    "fine_nu_lu": 0.0011,
+    "primary_mach": 0.1664,
+    "fine_mach": 0.1144,
+    "primary_drho_pct": 2.1203,
+    "fine_drho_pct": 0.9499,
+    "Q_L_primary": 123.57,
+    "Q_L_fine": 122.83,
+    "Q_L_rel_diff_pct": 0.599,
+    "dP_primary": 4.105,
+    "dP_fine": 3.965,
+    "dP_rel_diff_pct": 3.41,
+    "TAWSS_th_primary": 11.408,
+    "TAWSS_th_fine": 10.997,
+    "TAWSS_post_primary": 4.837,
+    "TAWSS_post_fine": 4.874,
+    "OSI_post_primary": 0.00528,
+    "OSI_post_fine": 0.013369,
+    "OSI_abs_diff": 0.008089,
+    "fine_case_converged": false
+  }
+}

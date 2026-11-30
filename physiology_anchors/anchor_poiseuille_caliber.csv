@@ -1,0 +1,10 @@
+label,resistance_drop_d_pct,resistance_ratio,diameter_ratio,diameter_increase_pct
+Ouattara 0.10 ug/kg/min,4.0,0.96,1.01026,1.03
+sweep lower bound,10.0,0.9,1.02669,2.67
+Ouattara 0.25 ug/kg/min,11.0,0.89,1.02956,2.96
+Noseir forearm (derived),18.6,0.814,1.05281,5.28
+Ouattara 0.50 / primary scenario,20.0,0.8,1.05737,5.74
+Ouattara 0.75,23.0,0.77,1.06752,6.75
+Ouattara 1.00,26.0,0.74,1.07818,7.82
+Ouattara 1.00 no-NE subgroup,29.0,0.71,1.0894,8.94
+sweep upper bound,30.0,0.7,1.09327,9.33

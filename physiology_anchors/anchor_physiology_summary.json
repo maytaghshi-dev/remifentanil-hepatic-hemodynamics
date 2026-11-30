@@ -1,0 +1,39 @@
+{
+  "n_blankA_rows": 17,
+  "n_blankB_rows": 15,
+  "poiseuille_d20_diameter_increase_pct": 5.74,
+  "poiseuille_d10_to_d30_diameter_increase_pct": [
+    2.67,
+    9.33
+  ],
+  "noseir_forearm_resistance_drop_pct": 18.6,
+  "ouattara_svr_drop_pct": {
+    "0.25": 11,
+    "0.50": 20,
+    "0.75": 23,
+    "1.00": 26,
+    "1.00_noNE_subgroup": 29
+  },
+  "retractor_force_N": [
+    4.85,
+    0.63
+  ],
+  "rigid_blade_pressure_mmHg_8_10_12cm2": [
+    45.5,
+    36.4,
+    30.3
+  ],
+  "silicone_disk_pressure_mmHg_25_30_35cm2": [
+    14.6,
+    12.1,
+    10.4
+  ],
+  "caveats": [
+    "contact areas are illustrative assumptions, not measured; only the force is published",
+    "the 4.85 N force is from an ex vivo porcine gallbladder-exposure test of polymer films (Aldeghaither 2016), used here only as an order-of-magnitude load",
+    "Diebel 1992 is porcine with intra-abdominal (not point) pressure",
+    "Unlugenc 2007 relaxation values are read from a figure and approximate",
+    "Schilling 1997 values are from the abstract; full text pending",
+    "no ex vivo human hepatic-artery myography exists for remifentanil"
+  ]
+}

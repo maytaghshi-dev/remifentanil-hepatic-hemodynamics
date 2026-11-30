@@ -1,0 +1,10 @@
+sender,receiver,ligand,receptor,pathway,n_shared_donors,donors_both_nonzero,pct_donors_both_nonzero,lig_cpm_med,rec_cpm_med,geom_mean_cpm_med
+Hepatic Artery,Vascular Smooth Muscle Cell,PDGFB,PDGFRB,Mural recruitment / arterial wall stability,24,24,100.0,229.11,558.51,337.18
+Hepatic Artery,Vascular Smooth Muscle Cell,JAG1,NOTCH3,Arterial EC-VSMC identity & contractile tone,24,24,100.0,273.15,467.16,337.87
+Hepatic Artery,Vascular Smooth Muscle Cell,EDN1,EDNRA,Endothelin-1 vasoconstrictor axis,24,22,91.7,104.81,301.46,157.18
+Hepatic Artery,Hepatic Artery,KLF2,NOS3,Intra-EC shear mechanotransduction (KLF2->eNOS),53,52,98.1,467.98,94.75,249.87
+Hepatic Artery,Hepatic Artery,ENTPD1,NT5E,Endothelial ATP->AMP->Adenosine (CD39->CD73 HABR),53,52,98.1,178.96,41.49,89.13
+Hepatic Artery,Vascular Smooth Muscle Cell,NT5E,ADORA2A,Adenosine -> A2A receptor axis,24,3,12.5,39.0,0.0,0.0
+Hepatic Artery,Vascular Smooth Muscle Cell,NT5E,ADORA2B,Adenosine -> A2B receptor axis,24,13,54.2,39.0,0.82,4.94
+Periportal LSEC,Hepatic Stellate Cell,EDN1,EDNRA,Sinusoidal LSEC ET-1 -> HSC contraction,48,48,100.0,35.88,100.86,51.53
+Hepatic Artery,Vascular Smooth Muscle Cell,OPRM1,CACNA1C,Negative control: mu-opioid vs VSMC CaV1.2,24,18,75.0,0.7,70.96,6.58

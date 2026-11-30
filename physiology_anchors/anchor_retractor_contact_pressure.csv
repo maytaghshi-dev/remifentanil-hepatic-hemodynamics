@@ -1,0 +1,7 @@
+device,contact_area_cm2,force_N,pressure_pa,pressure_mmHg,pressure_mmHg_force_minus_1sd,pressure_mmHg_force_plus_1sd,nearest_diebel_regime
+rigid Nathanson narrow blade,8,4.85,6062.5,45.5,39.6,51.4,Diebel 40 mmHg row
+rigid Nathanson narrow blade,10,4.85,4850.0,36.4,31.7,41.1,between Diebel 30 and 40 mmHg rows
+rigid Nathanson narrow blade,12,4.85,4041.7,30.3,26.4,34.3,between Diebel 30 and 40 mmHg rows
+silicone disk added,25,4.85,1940.0,14.6,12.7,16.4,near Diebel 10 mmHg row
+silicone disk added,30,4.85,1616.7,12.1,10.6,13.7,near Diebel 10 mmHg row
+silicone disk added,35,4.85,1385.7,10.4,9.0,11.7,near Diebel 10 mmHg row

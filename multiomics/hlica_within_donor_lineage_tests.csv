@@ -1,0 +1,6 @@
+subtype_A,subtype_B,gene,n_shared_donors,med_cpm_A,med_cpm_B,wilcoxon_p
+Vascular Smooth Muscle Cell,Hepatic Stellate Cell,CACNA1C,23,72.96,19.51,1.1920928955078125e-06
+Vascular Smooth Muscle Cell,Hepatic Stellate Cell,ADRA1A,23,170.52,49.2,2.384185791015625e-07
+Vascular Smooth Muscle Cell,Hepatic Stellate Cell,OPRM1,23,0.07,0.0,0.10746614473256638
+Vascular Smooth Muscle Cell,Hepatic Stellate Cell,NT5E,23,1.13,0.0,0.6274460333215013
+Vascular Smooth Muscle Cell,Hepatic Stellate Cell,ENTPD1,23,80.64,38.24,4.935264587402344e-05

@@ -1,0 +1,183 @@
+{
+  "baseline_params": {
+    "left_share": 0.35,
+    "sin_grad_frac": 0.6,
+    "MAP0": 73.0,
+    "P_pv0": 10.0,
+    "P_ivc0": 7.0,
+    "P_sin0": 8.8,
+    "P_pha0": 71.5,
+    "CO0": 93.0,
+    "Q_ha0": 6.45,
+    "Q_pv0": 9.99,
+    "Q_haL0": 2.2575,
+    "Q_haR0": 4.1925,
+    "Q_pvL0": 3.4964999999999997,
+    "Q_pvR0": 6.4935,
+    "R_sys0": 0.8620689655172413,
+    "R_spl0": 6.306306306306306,
+    "R_cha0": 0.23255813953488372,
+    "R_aL0": 27.574750830564785,
+    "R_aR0": 14.895646988670245,
+    "R_pvL0": 0.34320034320034304,
+    "R_pvR0": 0.1848001848001847,
+    "R_sinL0": 0.3128258602711159,
+    "R_sinR0": 0.16844469399213932,
+    "dp_3d_L0": 0.45,
+    "dp_3d_R0": 0.25,
+    "C_ao": 1.35,
+    "C_pv": 1.2,
+    "C_sinL": 0.12249999999999998,
+    "C_sinR": 0.22749999999999998
+  },
+  "svzerod_parity": {
+    "svzerod_MAP": 72.811,
+    "python_MAP": 73.0,
+    "MAP_rel_err_pct": 0.2591,
+    "svzerod_LHA_mL_min": 135.043,
+    "python_LHA_mL_min": 135.45,
+    "LHA_rel_err_pct": 0.3001,
+    "svzerod_RHA_mL_min": 250.794,
+    "python_RHA_mL_min": 251.55,
+    "RHA_rel_err_pct": 0.3006,
+    "svzerod_PV_mL_min": 597.705,
+    "python_PV_mL_min": 599.4,
+    "PV_rel_err_pct": 0.2828
+  },
+  "habr_calibration": {
+    "0.25": {
+      "phi": 0.25,
+      "g": 0.45701,
+      "occ_Q_ha_rise_pct": 29.8,
+      "occ_MAP_mmHg": 79.9,
+      "buffering_fraction": 0.1936,
+      "a_eq": 1.3305
+    },
+    "0.5": {
+      "phi": 0.5,
+      "g": 0.15386,
+      "occ_Q_ha_rise_pct": 29.8,
+      "occ_MAP_mmHg": 79.9,
+      "buffering_fraction": 0.1936,
+      "a_eq": 1.9817
+    },
+    "0.75": {
+      "phi": 0.75,
+      "g": 0.05595,
+      "occ_Q_ha_rise_pct": 29.8,
+      "occ_MAP_mmHg": 79.9,
+      "buffering_fraction": 0.1936,
+      "a_eq": 3.6996
+    }
+  },
+  "ne_calibration": {
+    "T2_target": {
+      "MAP": 84.0,
+      "Q_ha_mL_min": 293.4,
+      "HA_cond_indexed": 1.9
+    },
+    "T2_fitted": {
+      "m_sys": 1.1471,
+      "m_ha": 1.5609,
+      "MAP": 84.0,
+      "Q_ha_mL_min": 293.4,
+      "HA_cond_indexed": 2.12
+    },
+    "T3_target": {
+      "MAP": 93.0,
+      "Q_ha_mL_min": 255.6,
+      "HA_cond_indexed": 1.6
+    },
+    "T3_extrapolated": {
+      "m_sys": 1.2452,
+      "m_ha": 1.9349,
+      "MAP": 91.08,
+      "Q_ha_mL_min": 259.8,
+      "HA_cond_indexed": 1.72
+    },
+    "pressure_support_only_at_84mmHg": {
+      "m_sys": 1.1824,
+      "MAP": 84.0,
+      "Q_ha_mL_min": 452.9
+    }
+  },
+  "applied_3d_loss_calibrated_params": {
+    "baseline_params": {
+      "left_share": 0.35,
+      "sin_grad_frac": 0.6,
+      "MAP0": 73.0,
+      "P_pv0": 10.0,
+      "P_ivc0": 7.0,
+      "P_sin0": 8.8,
+      "P_pha0": 71.5,
+      "CO0": 93.0,
+      "Q_ha0": 6.45,
+      "Q_pv0": 9.99,
+      "Q_haL0": 2.2575,
+      "Q_haR0": 4.1925,
+      "Q_pvL0": 3.4964999999999997,
+      "Q_pvR0": 6.4935,
+      "R_sys0": 0.8620689655172413,
+      "R_spl0": 6.306306306306306,
+      "R_cha0": 0.23255813953488372,
+      "R_aL0": 26.420102378737543,
+      "R_aR0": 14.40417728085868,
+      "R_pvL0": 0.34320034320034304,
+      "R_pvR0": 0.1848001848001847,
+      "R_sinL0": 0.3128258602711159,
+      "R_sinR0": 0.16844469399213932,
+      "dp_3d_L0": 3.05661888,
+      "dp_3d_R0": 2.31048675,
+      "C_ao": 1.35,
+      "C_pv": 1.2,
+      "C_sinL": 0.12249999999999998,
+      "C_sinR": 0.22749999999999998
+    },
+    "habr_calibration_3d": {
+      "0.25": {
+        "phi": 0.25,
+        "g": 0.475913,
+        "occ_Q_ha_rise_pct": 29.8,
+        "occ_MAP_mmHg": 79.95,
+        "buffering_fraction": 0.1924,
+        "a_eq": 1.3331
+      },
+      "0.5": {
+        "phi": 0.5,
+        "g": 0.158701,
+        "occ_Q_ha_rise_pct": 29.8,
+        "occ_MAP_mmHg": 79.95,
+        "buffering_fraction": 0.1924,
+        "a_eq": 1.9988
+      },
+      "0.75": {
+        "phi": 0.75,
+        "g": 0.052964,
+        "occ_Q_ha_rise_pct": 29.8,
+        "occ_MAP_mmHg": 79.95,
+        "buffering_fraction": 0.1924,
+        "a_eq": 3.9928
+      }
+    },
+    "ne_calibration_3d": {
+      "assumptions": "van Limmen et al. (2022) 28-patient cohort assuming BSA=1.8 m^2; T2 fitted, T3 held-out dose level (0.14/0.084 = 1.667x)",
+      "T2_fitted": {
+        "m_sys": 1.14711,
+        "m_ha": 1.5834,
+        "MAP": 84.0,
+        "Q_ha_mL_min": 293.4
+      },
+      "T3_target": {
+        "MAP": 93.0,
+        "Q_ha_mL_min": 255.6
+      },
+      "T3_extrapolated": {
+        "m_sys": 1.24519,
+        "m_ha": 1.97234,
+        "MAP": 91.08,
+        "Q_ha_mL_min": 259.76,
+        "Q_ha_rel_err_pct": 1.628
+      }
+    }
+  }
+}

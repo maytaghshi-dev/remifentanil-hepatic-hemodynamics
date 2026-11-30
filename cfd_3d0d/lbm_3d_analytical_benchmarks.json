@@ -1,0 +1,47 @@
+{
+  "B1_straight_poiseuille": {
+    "R_lu": 14.0,
+    "n_act": 4928,
+    "steps": 8000,
+    "mlups": 39.2,
+    "Q_exact": 6.15752,
+    "Q_num": 6.15134,
+    "Q_err_pct": 0.1005,
+    "WSS_exact": 0.0002857,
+    "WSS_num": 0.0002856,
+    "WSS_err_pct": 0.0398,
+    "PASS": true
+  },
+  "B2_rotated45_poiseuille_opencaps": {
+    "R_lu": 12.0,
+    "L_eff": 55.15,
+    "n_act": 25284,
+    "Q_exact": 1.48014,
+    "Q_num": 1.47234,
+    "Q_err_pct": 0.5271,
+    "WSS_exact": 0.0001091,
+    "WSS_num": 0.000109,
+    "WSS_err_pct": 0.0631,
+    "PASS": true
+  },
+  "B3_compressed_ellipse_S50": {
+    "a_lu": 16.0,
+    "b_lu": 8.0,
+    "n_act": 3232,
+    "Q_exact": 4.02124,
+    "Q_num": 4.01874,
+    "Q_err_pct": 0.0622,
+    "PASS": true
+  },
+  "B4_pulsatile_womersley": {
+    "alpha": 2.1,
+    "T_lu": 2793,
+    "Q_amp_exact": 4.91464,
+    "Q_amp_num": 4.91119,
+    "Q_amp_err_pct": 0.0702,
+    "phase_exact_deg": -35.78,
+    "phase_num_deg": -35.69,
+    "phase_err_deg": 0.084,
+    "PASS": true
+  }
+}

@@ -1,0 +1,16 @@
+source,pmid,species_setting,pressure_mmHg,metric,value_pct_of_baseline,spread,note
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",10,HABF,60.9,16.7,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",10,PVBF,72.6,23.9,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",10,HMCBF,80.8,12.6,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",20,HABF,45.4,22.7,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",20,PVBF,65.5,19.5,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",20,HMCBF,71.1,15.8,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",30,HABF,33.3,19.0,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",30,PVBF,54.9,21.8,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",30,HMCBF,60.3,15.9,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",40,HABF,30.1,17.0,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",40,PVBF,47.8,20.8,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Diebel 1992 J Trauma 33:279 (Table 2),1507294,"anesthetized swine, n=5, no steatosis, MAP maintained",40,HMCBF,48.4,8.4,mean+-SD; intra-abdominal pressure raised with intraperitoneal fluid
+Jakimowicz 1998 Surg Endosc,9479726,"human laparoscopic cholecystectomy, duplex Doppler",7,portal venous flow,57.4,81.0,990+-100 -> 568+-81 mL/min (-37%); abstract
+Jakimowicz 1998 Surg Endosc,9479726,"human laparoscopic cholecystectomy, duplex Doppler",14,portal venous flow,44.4,56.0,990+-100 -> 440+-56 mL/min (-53%); abstract
+Schilling 1997 J Am Coll Surg,9100683,"human laparoscopy, laser Doppler, n=18",15,liver microcirculatory flow change 10->15 mmHg,61.0,,-39% relative to 10 mmHg; flow falls with operative time r=0.88; abstract only (full text not yet received)

@@ -1,0 +1,6 @@
+control,MAP_mmHg,Q_L_mL_min,Q_R_mL_min,dQ_L_pct,dQ_R_pct
+Systemic-only (-20%),61.72,110.23,212.09,-15.47,-15.98
+Splanchnic-only (-20%),71.47,125.27,241.85,-3.93,-4.19
+Hepatic-only equal (-20%),72.08,154.67,306.29,18.62,21.34
+"Hepatic-only RHA (-20%, r=0)",72.38,128.25,308.72,-1.64,22.31
+Reversal control (LHA -20% only),72.74,157.2,250.41,20.56,-0.8

@@ -1,0 +1,35 @@
+[
+  {
+    "compartment": "Mesenchyme",
+    "shape": [
+      31278,
+      32624
+    ],
+    "integer_umi": true,
+    "missing_genes": [
+      "RGS5"
+    ]
+  },
+  {
+    "compartment": "Endothelial",
+    "shape": [
+      86530,
+      32624
+    ],
+    "integer_umi": true,
+    "missing_genes": [
+      "RGS5"
+    ]
+  },
+  {
+    "compartment": "Hepatocyte",
+    "shape": [
+      228368,
+      32624
+    ],
+    "integer_umi": true,
+    "missing_genes": [
+      "RGS5"
+    ]
+  }
+]

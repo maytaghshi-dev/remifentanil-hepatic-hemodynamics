@@ -1,0 +1,55 @@
+dataset,subtype,gene,total_cells,total_donors,elig_cells,elig_donors,donors_nonzero,cpm_med,pct_med
+Full_HLiCA,Vascular Smooth Muscle Cell,OPRM1,15849,78,15565,25,13,0.07,0.09
+Full_HLiCA,Vascular Smooth Muscle Cell,CACNA1C,15849,78,15565,25,25,68.97,39.52
+Full_HLiCA,Vascular Smooth Muscle Cell,ADRA1A,15849,78,15565,25,25,169.39,50.27
+Full_HLiCA,Vascular Smooth Muscle Cell,KLF2,15849,78,15565,25,22,274.86,57.14
+Full_HLiCA,Vascular Smooth Muscle Cell,NOS3,15849,78,15565,25,7,0.0,0.0
+Full_HLiCA,Vascular Smooth Muscle Cell,ADA,15849,78,15565,25,23,16.37,12.5
+Full_HLiCA,Vascular Smooth Muscle Cell,NT5E,15849,78,15565,25,19,1.17,1.01
+Full_HLiCA,Vascular Smooth Muscle Cell,ENTPD1,15849,78,15565,25,25,79.97,33.13
+Full_HLiCA,Vascular Smooth Muscle Cell,CACNA1C_and_ADRA1A_dual,15849,78,15565,25,25,,21.66
+Excl_H37_H38,Vascular Smooth Muscle Cell,OPRM1,15849,78,15565,25,13,0.07,0.09
+Excl_H37_H38,Vascular Smooth Muscle Cell,CACNA1C,15849,78,15565,25,25,68.97,39.52
+Excl_H37_H38,Vascular Smooth Muscle Cell,ADRA1A,15849,78,15565,25,25,169.39,50.27
+Excl_H37_H38,Vascular Smooth Muscle Cell,KLF2,15849,78,15565,25,22,274.86,57.14
+Excl_H37_H38,Vascular Smooth Muscle Cell,NOS3,15849,78,15565,25,7,0.0,0.0
+Excl_H37_H38,Vascular Smooth Muscle Cell,ADA,15849,78,15565,25,23,16.37,12.5
+Excl_H37_H38,Vascular Smooth Muscle Cell,NT5E,15849,78,15565,25,19,1.17,1.01
+Excl_H37_H38,Vascular Smooth Muscle Cell,ENTPD1,15849,78,15565,25,25,79.97,33.13
+Excl_H37_H38,Vascular Smooth Muscle Cell,CACNA1C_and_ADRA1A_dual,15849,78,15565,25,25,,21.66
+Full_HLiCA,Hepatic Artery,OPRM1,23642,95,23338,53,27,0.24,0.15
+Full_HLiCA,Hepatic Artery,CACNA1C,23642,95,23338,53,29,1.29,0.37
+Full_HLiCA,Hepatic Artery,ADRA1A,23642,95,23338,53,35,6.76,1.33
+Full_HLiCA,Hepatic Artery,KLF2,23642,95,23338,53,53,467.98,44.71
+Full_HLiCA,Hepatic Artery,NOS3,23642,95,23338,53,52,94.75,25.0
+Full_HLiCA,Hepatic Artery,ADA,23642,95,23338,53,52,65.98,20.83
+Full_HLiCA,Hepatic Artery,NT5E,23642,95,23338,53,52,41.49,12.0
+Full_HLiCA,Hepatic Artery,ENTPD1,23642,95,23338,53,53,178.96,34.38
+Full_HLiCA,Hepatic Artery,CACNA1C_and_ADRA1A_dual,23642,95,23338,53,0,,0.0
+Excl_H37_H38,Hepatic Artery,OPRM1,23642,95,23338,53,27,0.24,0.15
+Excl_H37_H38,Hepatic Artery,CACNA1C,23642,95,23338,53,29,1.29,0.37
+Excl_H37_H38,Hepatic Artery,ADRA1A,23642,95,23338,53,35,6.76,1.33
+Excl_H37_H38,Hepatic Artery,KLF2,23642,95,23338,53,53,467.98,44.71
+Excl_H37_H38,Hepatic Artery,NOS3,23642,95,23338,53,52,94.75,25.0
+Excl_H37_H38,Hepatic Artery,ADA,23642,95,23338,53,52,65.98,20.83
+Excl_H37_H38,Hepatic Artery,NT5E,23642,95,23338,53,52,41.49,12.0
+Excl_H37_H38,Hepatic Artery,ENTPD1,23642,95,23338,53,53,178.96,34.38
+Excl_H37_H38,Hepatic Artery,CACNA1C_and_ADRA1A_dual,23642,95,23338,53,0,,0.0
+Full_HLiCA,Periportal Hepatocyte,OPRM1,86306,70,86208,55,42,1.01,0.51
+Full_HLiCA,Periportal Hepatocyte,CACNA1C,86306,70,86208,55,21,0.0,0.0
+Full_HLiCA,Periportal Hepatocyte,ADRA1A,86306,70,86208,55,54,980.79,88.07
+Full_HLiCA,Periportal Hepatocyte,KLF2,86306,70,86208,55,47,1.6,0.69
+Full_HLiCA,Periportal Hepatocyte,NOS3,86306,70,86208,55,30,0.08,0.04
+Full_HLiCA,Periportal Hepatocyte,ADA,86306,70,86208,55,46,4.97,2.57
+Full_HLiCA,Periportal Hepatocyte,NT5E,86306,70,86208,55,52,18.88,6.25
+Full_HLiCA,Periportal Hepatocyte,ENTPD1,86306,70,86208,55,44,1.28,0.73
+Full_HLiCA,Periportal Hepatocyte,CACNA1C_and_ADRA1A_dual,86306,70,86208,55,20,,0.0
+Excl_H37_H38,Periportal Hepatocyte,OPRM1,85681,68,85583,53,40,1.01,0.43
+Excl_H37_H38,Periportal Hepatocyte,CACNA1C,85681,68,85583,53,21,0.0,0.0
+Excl_H37_H38,Periportal Hepatocyte,ADRA1A,85681,68,85583,53,52,931.01,87.88
+Excl_H37_H38,Periportal Hepatocyte,KLF2,85681,68,85583,53,45,1.6,0.69
+Excl_H37_H38,Periportal Hepatocyte,NOS3,85681,68,85583,53,28,0.08,0.03
+Excl_H37_H38,Periportal Hepatocyte,ADA,85681,68,85583,53,44,5.12,2.55
+Excl_H37_H38,Periportal Hepatocyte,NT5E,85681,68,85583,53,50,19.59,5.82
+Excl_H37_H38,Periportal Hepatocyte,ENTPD1,85681,68,85583,53,42,1.28,0.73
+Excl_H37_H38,Periportal Hepatocyte,CACNA1C_and_ADRA1A_dual,85681,68,85583,53,20,,0.0

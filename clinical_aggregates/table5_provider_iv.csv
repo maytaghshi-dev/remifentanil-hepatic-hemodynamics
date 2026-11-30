@@ -1,0 +1,7 @@
+Test,N,Providers,ClusterF,Estimate,Cluster_p,Notes
+1. Out-of-Cohort Non-SG LBW Pref (Base),684,63,15.46,2SLS +2.9 pp (95%CI +0.6 to +5.3) per +0.1 LBW,0.0157,"RF LPM p=0.0054, RF Logit p=0.0014; AR 95%CI [+0.90, +6.45] pp; Cluster balance: BMI p=0.0928, ALT p=0.3185, surg_h p=0.0005, Tolv p=0.0258"
+2. Out-of-Cohort Non-SG LBW Pref (+Tolv/Prop/RL/NE),684,63,15.93,2SLS +3.3 pp (95%CI +0.9 to +5.8) per +0.1 LBW,0.0093,"RF LPM p=0.0004; RF Logit p=0.0002; AR 95%CI [+1.38, +7.35] pp"
+3. Expanded Covariate-Adj (+Sevo+Cipro+Prop+Tolv+RL+NE),684,63,16.13,2SLS +3.4 pp (95%CI -0.8 to +7.5) per +0.1 LBW,0.1092,"RF LPM p=0.0532; RF Logit p=0.0360; AR 95%CI [-0.04, +9.74] pp; Quartile Q4-vs-Q1 p=0.1492"
+4. Out-of-Cohort Residualized Mg Pref (2SLS IV),684,63,12.71,2SLS +6.0 pp (95%CI -1.1 to +13.1) per +1 mg,0.0957,"RF LPM p=0.0412; RF Logit p=0.0260; AR 95%CI [+0.22, +17.95] pp"
+5. Within-Provider Fixed Effects (>=5 SG cases),640,45,,aOR 1.210 (+3.1 pp/mg),0.1467,Logit FE p=0.0826
+6. Falsification IV: Non-Upper-Abd Surgeries (LOO),7307,60,509.77,2SLS +0.76 pp (95%CI -0.07 to +1.59) per +0.1 LBW,0.0727,RF LPM +0.069 (p=0.0609); RF Logit p=0.0414
