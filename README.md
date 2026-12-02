@@ -12,6 +12,8 @@ clinician-level records are included.
 | `physiology_anchors/` | `08_anchor_physiology_poiseuille_compression.py` and its frozen tables. Transcribes published human vascular and surgical-compression measurements, converts a resistance drop to the arteriolar diameter change implied by Poiseuille's law, and converts a published retraction force to a contact pressure (P = F / A). |
 | `cfd_3d0d/` | Zero-dimensional hepatic arterial buffer response model, GPU lattice-Boltzmann benchmarks, 3D-0D pulsatile runs of a compressed hepatic artery bifurcation, and the frozen result tables and verification log. |
 | `multiomics/` | Donor-level analyses of public human liver datasets (HLiCA, GSE126848, GSE151648, GSE289173, GSE192741/GSE192742) and the frozen Mendelian randomization table. |
+| `external_databases/` | Reproducible external surgical database script (`mover_epic_cohort_and_models.py`) for MOVER EPIC cohort assembly and patient-clustered LBW-normalized logistic regression (satisfies UCI MOVER DUA open-code requirement; requires authorized local MOVER files). |
+| `jca_manuscript_scripts/` | Manuscript statistical recomputation (`recompute_infusion_rate.py`), 3D Couinaud hepatic arterial mapping (`render_fig4a_3d_cfd.py`), vector mechanism rendering (`make_fig5_biorender_vector.py`), and publication ggplot2 scripts (`make_jca_figs_ggplot2.R`). |
 | `clinical_aggregates/` | Aggregate clinical summary tables. |
 
 ## Reproducing
