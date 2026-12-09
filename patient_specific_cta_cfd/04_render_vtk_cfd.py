@@ -30,23 +30,56 @@ pv.OFF_SCREEN = True
 
 
 def _compute_broadside_camera(tree_npz, zoom_scale: float = 1.0):
-    """Compute an anatomical broadside camera from the PCA plane of PHA/LHA/RHA centerlines."""
-    pts = np.vstack([tree_npz["p_in"], tree_npz["p_L"], tree_npz["p_R"]])
+    """Compute a true right-handed 3D anatomical anterior camera (PHA bottom, RHA left, LHA right)."""
+    p_in, p_L, p_R = tree_npz["p_in"], tree_npz["p_L"], tree_npz["p_R"]
+    pts = np.vstack([p_in, p_L, p_R])
     center = pts.mean(axis=0)
-    centered = pts - center
-    _, _, vt = np.linalg.svd(centered, full_matrices=False)
-    normal = vt[2]
-    if normal[1] < 0:
-        normal = -normal
-    up = np.array([0.0, 0.0, 1.0])
-    if abs(np.dot(normal, up)) > 0.92:
-        up = vt[1]
+    apex = p_in[-1]
+    u_in = p_in[0] - apex; u_in /= max(1e-9, np.linalg.norm(u_in))
+    u_L = p_L[-1] - apex;  u_L  /= max(1e-9, np.linalg.norm(u_L))
+    u_R = p_R[-1] - apex;  u_R  /= max(1e-9, np.linalg.norm(u_R))
+
+    # Screen UP: opposite of PHA inlet blended with bifurcation branches (PHA enters from bottom)
+    u_up = (-u_in) + 0.6 * (u_L + u_R)
+    u_up /= max(1e-9, np.linalg.norm(u_up))
+
+    # Screen RIGHT: RHA -> LHA orthogonalized against u_up (RHA on viewer left, LHA on viewer right)
+    u_right = u_L - u_R
+    u_right = u_right - np.dot(u_right, u_up) * u_up
+    u_right /= max(1e-9, np.linalg.norm(u_right))
+
+    # Right-handed camera position vector (forward = -cam_dir => forward x u_up = u_right)
+    cam_dir = np.cross(u_right, u_up)
+    cam_dir /= max(1e-9, np.linalg.norm(cam_dir))
+
     span = float(np.linalg.norm(pts.max(axis=0) - pts.min(axis=0)))
-    dist = 1.65 * span * zoom_scale
-    view_dir = normal + 0.18 * vt[0] + 0.12 * vt[1]
-    view_dir /= np.linalg.norm(view_dir)
-    cam_pos = center + dist * view_dir
-    return [tuple(cam_pos), tuple(center), tuple(up)]
+    dist = 1.92 * span * zoom_scale
+    cam_pos = center + dist * cam_dir
+    return [tuple(cam_pos), tuple(center), tuple(u_up)]
+
+
+def _add_anatomical_labels(pl: pv.Plotter, tree_npz, font_size: int = 24):
+    """Add crisp PHA, RHA, and LHA labels near the open vessel ends."""
+    p_in, p_L, p_R = tree_npz["p_in"], tree_npz["p_L"], tree_npz["p_R"]
+    n_in = tree_npz["n_in_flow"] / max(1e-9, np.linalg.norm(tree_npz["n_in_flow"]))
+    n_L = tree_npz["n_L_flow"] / max(1e-9, np.linalg.norm(tree_npz["n_L_flow"]))
+    n_R = tree_npz["n_R_flow"] / max(1e-9, np.linalg.norm(tree_npz["n_R_flow"]))
+    pts = np.vstack([
+        p_in[0] + 0.5 * n_in,
+        p_R[-1] - 0.5 * n_R,
+        p_L[-1] - 0.5 * n_L,
+    ])
+    pl.add_point_labels(
+        pts,
+        ["PHA", "RHA", "LHA"],
+        font_size=font_size,
+        text_color="#0F172A",
+        bold=True,
+        shape_color="white",
+        shape_opacity=0.80,
+        show_points=False,
+        always_visible=True,
+    )
 
 
 def _clip_open_caps(stl_mesh: pv.PolyData, tree_npz) -> pv.PolyData:
@@ -161,6 +194,7 @@ def render_tawss_surface(
             n_labels=5,
         ),
     )
+    _add_anatomical_labels(pl, tree_npz, font_size=24)
     pl.camera_position = cam_main
     main_png = RENDER_DIR / f"{cid}_{state_id}_tawss_main.png"
     pl.screenshot(str(main_png), transparent_background=False)
@@ -284,6 +318,7 @@ def render_streamlines(
             n_labels=5,
         ),
     )
+    _add_anatomical_labels(pl, tree_npz, font_size=24)
     pl.camera_position = cam_main
     out_png = RENDER_DIR / f"{cid}_{state_id}_streamlines.png"
     pl.screenshot(str(out_png), transparent_background=False)
@@ -318,7 +353,7 @@ def build_preview(cid: str):
             f"{row['label']}\nQ_L={row['Q_L_mL_min']:.1f} mL/min{dq_str} | Throat TAWSS={row['TAWSS_throat_Pa']:.2f} Pa",
             fontsize=10.5, fontweight="bold", pad=8, color="#0F172A",
         )
-        ax_ins = ax.inset_axes([0.02, 0.62, 0.32, 0.32])
+        ax_ins = ax.inset_axes([0.02, 0.04, 0.30, 0.30])
         ax_ins.imshow(Image.open(zoom_png))
         ax_ins.set_xticks([]); ax_ins.set_yticks([])
         for sp in ax_ins.spines.values():
@@ -394,7 +429,8 @@ def build_final_figure():
             f"Remifentanil ΔQ_LHA = {row_r['dQ_L_pct_vs_comp']:+.1f}% | Throat TAWSS = {row_r['TAWSS_throat_Pa']:.2f} Pa",
             fontsize=10.0, fontweight="bold", pad=6, color="#0F172A",
         )
-        ax_ins = ax.inset_axes([0.02, 0.60, 0.32, 0.34])
+        ins_bounds = [0.02, 0.61, 0.30, 0.30] if cid == "BDMAP_00001257" else [0.02, 0.04, 0.30, 0.30]
+        ax_ins = ax.inset_axes(ins_bounds)
         ax_ins.imshow(Image.open(zoom_png))
         ax_ins.set_xticks([]); ax_ins.set_yticks([])
         for sp in ax_ins.spines.values():
