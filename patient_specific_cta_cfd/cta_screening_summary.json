@@ -1,0 +1,192 @@
+[
+  {
+    "cid": "BDMAP_00001079",
+    "status": "ok",
+    "shape": [
+      512,
+      380,
+      908
+    ],
+    "zooms_mm": [
+      0.7890625,
+      0.7890625,
+      0.699999988079071
+    ],
+    "aorta_median_hu": 111.0,
+    "celiac_aa_median_hu": 88.0,
+    "celiac_aa_p90_hu": 149.0,
+    "portal_median_hu": 127.0,
+    "liver_median_hu": 65.0,
+    "liver_lesion_vox": 0,
+    "traced_arterial_vox": 11711,
+    "hi_hu": 150.0,
+    "lo_hu": 115.0,
+    "roi_slices": [
+      [
+        117,
+        306
+      ],
+      [
+        117,
+        245
+      ],
+      [
+        468,
+        599
+      ]
+    ],
+    "qc_png": "qc_cta_BDMAP_00001079.png"
+  },
+  {
+    "cid": "BDMAP_00001088",
+    "status": "ok",
+    "shape": [
+      512,
+      372,
+      483
+    ],
+    "zooms_mm": [
+      0.8417969942092896,
+      0.8417969942092896,
+      0.625
+    ],
+    "aorta_median_hu": 254.0,
+    "celiac_aa_median_hu": 184.0,
+    "celiac_aa_p90_hu": 229.0,
+    "portal_median_hu": 141.0,
+    "liver_median_hu": 52.0,
+    "liver_lesion_vox": 0,
+    "traced_arterial_vox": 33207,
+    "hi_hu": 150.0,
+    "lo_hu": 115.0,
+    "roi_slices": [
+      [
+        119,
+        339
+      ],
+      [
+        132,
+        243
+      ],
+      [
+        0,
+        158
+      ]
+    ],
+    "qc_png": "qc_cta_BDMAP_00001088.png"
+  },
+  {
+    "cid": "BDMAP_00001112",
+    "status": "ok",
+    "shape": [
+      509,
+      344,
+      967
+    ],
+    "zooms_mm": [
+      0.78515625,
+      0.78515625,
+      0.699999988079071
+    ],
+    "aorta_median_hu": 303.0,
+    "celiac_aa_median_hu": 246.5,
+    "celiac_aa_p90_hu": 308.0,
+    "portal_median_hu": 135.0,
+    "liver_median_hu": 65.0,
+    "liver_lesion_vox": 115,
+    "traced_arterial_vox": 18609,
+    "hi_hu": 166.7,
+    "lo_hu": 127.3,
+    "roi_slices": [
+      [
+        117,
+        354
+      ],
+      [
+        127,
+        248
+      ],
+      [
+        484,
+        595
+      ]
+    ],
+    "qc_png": "qc_cta_BDMAP_00001112.png"
+  },
+  {
+    "cid": "BDMAP_00001257",
+    "status": "ok",
+    "shape": [
+      425,
+      306,
+      615
+    ],
+    "zooms_mm": [
+      0.84375,
+      0.84375,
+      0.5
+    ],
+    "aorta_median_hu": 452.0,
+    "celiac_aa_median_hu": 403.0,
+    "celiac_aa_p90_hu": 477.0,
+    "portal_median_hu": 142.0,
+    "liver_median_hu": 73.0,
+    "liver_lesion_vox": 0,
+    "traced_arterial_vox": 48779,
+    "hi_hu": 248.6,
+    "lo_hu": 189.8,
+    "roi_slices": [
+      [
+        64,
+        313
+      ],
+      [
+        97,
+        226
+      ],
+      [
+        387,
+        615
+      ]
+    ],
+    "qc_png": "qc_cta_BDMAP_00001257.png"
+  },
+  {
+    "cid": "BDMAP_00001322",
+    "status": "ok",
+    "shape": [
+      512,
+      448,
+      852
+    ],
+    "zooms_mm": [
+      0.736328125,
+      0.736328125,
+      1.0
+    ],
+    "aorta_median_hu": 87.0,
+    "celiac_aa_median_hu": 129.0,
+    "celiac_aa_p90_hu": 162.0,
+    "portal_median_hu": 151.0,
+    "liver_median_hu": 114.0,
+    "liver_lesion_vox": 0,
+    "traced_arterial_vox": 11992,
+    "hi_hu": 150.0,
+    "lo_hu": 159.0,
+    "roi_slices": [
+      [
+        110,
+        315
+      ],
+      [
+        130,
+        255
+      ],
+      [
+        330,
+        440
+      ]
+    ],
+    "qc_png": "qc_cta_BDMAP_00001322.png"
+  }
+]

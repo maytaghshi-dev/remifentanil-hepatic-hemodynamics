@@ -1,0 +1,74 @@
+[
+  {
+    "cid": "BDMAP_00001088",
+    "zooms_mm": [
+      0.8417969942092896,
+      0.8417969942092896,
+      0.625
+    ],
+    "aorta_median_hu": 254.0,
+    "celiac_aa_median_hu": 184.0,
+    "liver_lesion_vox": 0,
+    "D_PHA_mm": 3.906,
+    "D_LHA_mm": 3.745,
+    "D_RHA_mm": 2.225,
+    "bifurcation_angle_deg": 100.1,
+    "tortuosity_PHA": 1.077,
+    "tortuosity_LHA": 1.203,
+    "tortuosity_RHA": 1.265,
+    "L_PHA_mm": 13.5,
+    "L_LHA_mm": 22.2,
+    "L_RHA_mm": 23.0,
+    "throat_arc_mm": 8.61,
+    "A_min_over_A0_pct": 50.01,
+    "qc_mesh_png": "qc_mesh_BDMAP_00001088.png"
+  },
+  {
+    "cid": "BDMAP_00001112",
+    "zooms_mm": [
+      0.78515625,
+      0.78515625,
+      0.699999988079071
+    ],
+    "aorta_median_hu": 303.0,
+    "celiac_aa_median_hu": 246.5,
+    "liver_lesion_vox": 115,
+    "D_PHA_mm": 4.498,
+    "D_LHA_mm": 2.085,
+    "D_RHA_mm": 3.525,
+    "bifurcation_angle_deg": 124.2,
+    "tortuosity_PHA": 1.11,
+    "tortuosity_LHA": 1.155,
+    "tortuosity_RHA": 1.183,
+    "L_PHA_mm": 17.5,
+    "L_LHA_mm": 9.2,
+    "L_RHA_mm": 22.5,
+    "throat_arc_mm": 4.77,
+    "A_min_over_A0_pct": 50.0,
+    "qc_mesh_png": "qc_mesh_BDMAP_00001112.png"
+  },
+  {
+    "cid": "BDMAP_00001257",
+    "zooms_mm": [
+      0.84375,
+      0.84375,
+      0.5
+    ],
+    "aorta_median_hu": 452.0,
+    "celiac_aa_median_hu": 403.0,
+    "liver_lesion_vox": 0,
+    "D_PHA_mm": 4.497,
+    "D_LHA_mm": 3.695,
+    "D_RHA_mm": 2.0,
+    "bifurcation_angle_deg": 62.9,
+    "tortuosity_PHA": 1.012,
+    "tortuosity_LHA": 1.429,
+    "tortuosity_RHA": 1.734,
+    "L_PHA_mm": 6.2,
+    "L_LHA_mm": 21.0,
+    "L_RHA_mm": 17.6,
+    "throat_arc_mm": 8.5,
+    "A_min_over_A0_pct": 50.0,
+    "qc_mesh_png": "qc_mesh_BDMAP_00001257.png"
+  }
+]
